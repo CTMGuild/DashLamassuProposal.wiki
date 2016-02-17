@@ -1,6 +1,6 @@
 ## Changes
 
-To use these, clone the respective repository from https://github.com/deginner and checkout the branch named dash. Note that these are being tested at this point and are not assumed to be ready for usage in live machines (but you're welcome to test them on your computer).   Instructions for setting up Lamassu services are considered out of scope for this page.
+To use these, clone the respective repository from https://github.com/deginner and checkout the branch named **dash**. Note that these are being tested at this point and are not assumed to be ready for usage in live machines (but you're welcome to test them on your computer).   Instructions for setting up Lamassu services are considered out of scope for this page.
 
 
 #### lamassu-server and lamassu-admin
