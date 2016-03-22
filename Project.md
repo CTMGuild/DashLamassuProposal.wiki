@@ -22,18 +22,20 @@ The new default configuration defined at `lamassu-admin/database/lamassu.sql` is
 {
   "exchanges" : {
     "settings": {
-      "BTC": {
-        "commission": 1.0
-      }
+      "commission": 1.0,
+      -- [currency]commission i.e. DASHcommission
+      -- [currency]compliance i.e. DASHcompliance
     },
     "plugins" : {
-      "coins": ["BTC"],
+      "coins": {"BTC": true, "DASH": true},
       "current": {
-        "BTC": {
-          "ticker": "bitpay",
-          "trade": "bitstamp",
-          "transfer": "blockchain"
-        }
+        "coin": "DASH",
+        "ticker": "bitpay",
+        -- [currency]ticker i.e. DASHticker
+        "trade": "bitstamp",
+        -- [currency]trade i.e. DASHtrade
+        "transfer": "blockchain"
+        -- [currency]transfer i.e. DASHtransfer
       },
       ...
     }
@@ -61,15 +63,15 @@ The new default configuration defined at `lamassu-admin/database/lamassu.sql` is
 </tr>
 </table>
 
-and the new lamassu-dash plugin (mentioned in the next section) is able to update this config such that "coins" will contain both "BTC" and "DASH" and the "current" section will list "dash" as the plugin for each plugin type. lamassu-admin's backend has been modified to take into consideration that more than one coin may be present, the UI changes are still pending at this moment.
+and the new lamassu-poloniex plugin (mentioned in the next section) is able to update this config such that "coins" will contain both "BTC" and "DASH" and the "current" section will contain "DASH" prefixed versions for each plugin type. lamassu-admin's backend has been modified to take into consideration that more than one coin may be present, and all Poloniex and Dash related settings can be managed via the admin UI.
 
 lamassu-machine TBP (To Be Pushed).
 
 
 ## New plugins
 
-The Dash plugins are available https://github.com/deginner/lamassu-dash, they make use of https://github.com/deginner/dash-ticker and Poloniex. For now, to use this plugin clone its repository and link it to `node_modules/lamassu-dash` inside both lamassu-admin and lamassu-server repositories, then run the `setup` script included on it to update the active lamassu configuration.
+The Dash plugins are available https://github.com/deginner/lamassu-poloniex, they make use of https://github.com/deginner/dash-ticker and Poloniex. For now, to use this plugin clone its repository and link it to `node_modules/lamassu-poloniex` inside both lamassu-admin and lamassu-server repositories, then run the `setup` script included on it to update the active lamassu configuration.
 
-Poloniex is used for both wallet and trader functionality. One known limitation is that this exchange severely restricts how often you can get new addresses (1 per day), which may or may not affect your control (or understanding), as an operator, over cash outs. A possible workaround is to implement this part using the Dash RPC client, which would also give you full control over your funds. But, besides server(s) maintenance, one drawback of using the raw Dash RPC is the constant UTXO monitoring required to not stall your live service.
+Poloniex is used for both wallet and trader functionality. One known limitation is that this exchange severely restricts how often you can get new addresses (1 per day), which may or may not affect your control (or understanding), as an operator, over cash outs. After the initial beta release, we will implement this part using the Dash RPC client, which would also give you full control over your funds. But, besides server(s) maintenance, one drawback of using the raw Dash RPC is the constant UTXO monitoring required to not stall your live service.
 
-The trader plugin trades on the USDT/DASH pair, but doesn't take into consideration the volume available.
+The trader plugin trades on the USDT/DASH pair, but doesn't take into consideration the volume available. Later versions will allow chaining USD/BTC and BTC/DASH trades.
