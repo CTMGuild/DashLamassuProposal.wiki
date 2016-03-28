@@ -91,6 +91,6 @@ So far, two plugins have been written to support Dash on Lamassu: [lamassu-dashd
 
 Dashd is the standard dash daemon, and is accessed via RPC. This requires running a dash node, most likely in the same place you run lamassu-server.
 
-Poloniex is used for both wallet and trader functionality. One known limitation is that this exchange severely restricts how often you can get new addresses (1 per day), which may or may not affect your control (or understanding), as an operator, over cash outs. After the initial beta release, we will implement this part using the Dash RPC client, which would also give you full control over your funds. But, besides server(s) maintenance, one drawback of using the raw Dash RPC is the constant UTXO monitoring required to not stall your live service.
+Poloniex is used for both wallet and trader functionality. One known limitation is that this exchange severely restricts how often you can get new addresses (1 per day), which may or may not affect your control (or understanding), as an operator, over cash outs.
 
 The trader plugin trades on the USDT/DASH pair, but doesn't take into consideration the volume available. Later versions will allow chaining USD/BTC and BTC/DASH trades.
