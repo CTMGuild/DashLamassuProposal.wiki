@@ -87,7 +87,7 @@ Once a coin is selected, its price feed is followed and the machine expects a co
 
 ## New plugins
 
-So far, two plugins and a standalone service have been written to support Dash on Lamassu: [lamassu-dashd](https://github.com/deginner/lamassu-dashd), and [lamassu-poloniex](https://github.com/deginner/lamassu-poloniex).
+So far, two plugins have been written to support Dash on Lamassu: [lamassu-dashd](https://github.com/deginner/lamassu-dashd), and [lamassu-poloniex](https://github.com/deginner/lamassu-poloniex). These also rely on a standalone ticker publishing service: https://github.com/deginner/dash-ticker.
 
 Dashd is the standard dash daemon, and is accessed via RPC. This requires running a dash node, most likely in the same place you run lamassu-server.
 
