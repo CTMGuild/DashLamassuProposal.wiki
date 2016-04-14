@@ -15,7 +15,7 @@ While each of these can be overcome by a technically and financially capable mac
 
 ![Dedicated Services](http://i.imgur.com/U0UXZ5o.jpg)
 
-To address the issues indicated with the MVP architecture, a next generation of Dash services and components are being built.
+To address the issues indicated with the MVP architecture, a next generation of Dash services and components are being built. After the services are complete, and the [js client](https://github.com/deginner/bitjws-js) is ready, Lamassu plugins will need to be developed for each.
 
 ##### De Shared Wallet
 
