@@ -1,4 +1,4 @@
-## MVP (current)
+## MVP (testing)
 
 ![MVP Architecture](http://i.imgur.com/I87TN3k.jpg)
 
@@ -11,27 +11,27 @@ There are some known issues with this architecture. These are not easy to solve,
 
 While each of these can be overcome by a technically and financially capable machine operator, it is significantly more difficult than running a Bitcoin-only machine, which does not involve node operation, or finding a supply of a third party token.
 
-## Dedicated Dash Services
+## Dedicated Dash Services (current)
 
 ![Dedicated Services](http://i.imgur.com/U0UXZ5o.jpg)
 
-To address the issues indicated with the MVP architecture, a next generation of Dash services and components are being built. After the services are complete, and the [js client](https://github.com/deginner/bitjws-js) is ready, Lamassu plugins will need to be developed for each.
+To address the issues indicated with the MVP architecture, a next generation of Dash services and components are being built. Now that the services are complete, and the [js client](https://github.com/tappguild/bitjws-js) is ready, Lamassu plugins need to be developed for each.
 
 ##### De Shared Wallet
 
-The first to be completed is De Shared Wallet aka [desw](http://github.com/deginner/desw). Along with the [desw-dash](http://github.com/deginner/desw-dash) plugin, this service will make hot wallet, send and receive functionality available via API.
+The first to be completed is De Shared Wallet aka [desw](http://github.com/walletguild/desw). Along with the [desw-dash](http://github.com/walletguild/desw-dash) plugin, this service will make hot wallet, send and receive functionality available via API.
 
 ##### De Broker
 
 The second component, still under construction, is De Broker. The MVP version of this service will provide guaranteed price conversions between BTC, DASH, and USD. The USD will be accessed via the [Crypto Capital](https://cryptocapital.co) payment network.
 
-## Tigo CTM Goal
+## CTM Goal
 
 ![Tigo CTM Goal](http://i.imgur.com/C2dLvni.jpg)
 
-Deginner is planning to hard fork from the mainstream lamassu-machine code, and build a much more versatile interface. Eventually, this interface will be host to more advanced functionality like games and shopping. At first, the main difference will be cutting out the lamassu-server component entirely, and connecting directly to the dedicated services developed for the prior iteration.
+CTMGuild is has forked the alpha lamassu-machine code, with the intent to build a much more versatile interface. Eventually, this interface will be host to more advanced functionality like games and shopping. At first, the main difference will be cutting out the lamassu-server component entirely, and connecting directly to the dedicated services developed for the prior iteration.
 
-It is important to note that backwards compatibility will be broken in this fork, but Deginner will still maintain the mainstream plugins and components for the Dash community.
+It is important to note that backwards compatibility will be broken in this fork, but CTMGuild will still maintain the mainstream plugins and components for the Dash community.
 
 ## Lamassu Next Generation
 
@@ -39,4 +39,4 @@ It is important to note that backwards compatibility will be broken in this fork
 
 Finally, we have Lamassu's upcoming changes of an unknown timeline. They haven't given us any special information, aside from that contained in the general schema above. Their next generation of software will not require the operator to host their own server component (lamassu-server), and we will have their cooperation in implementing Dash support via plugins or some appropriate code integration.
 
-After this Next Generation is released, and Dash support is developed, Deginner will maintain the original Lamassu dash plugins for at least 6 mos.
+After this Next Generation is released, and Dash support is developed, CTMGuild will maintain the original Lamassu dash plugins for at least a year.
